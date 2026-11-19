@@ -1,0 +1,20 @@
+# ── 機密:絕對不要上傳 ──
+.streamlit/secrets.toml
+
+# ── 原始資料與維護過程產生的檔案(很大,也不需要公開)──
+data/
+all1_*
+*.db
+!pharma.db
+*.db.new
+*.xlsx
+match_result.csv
+audit_sample.csv
+
+# ── Python 與編輯器 ──
+__pycache__/
+*.pyc
+.venv/
+venv/
+.DS_Store
+37_*.csv
